@@ -17,7 +17,7 @@ class TweetService
      */
     public function getTweets(): Collection
     {
-        return Tweet::with('images')->orderBy('created_at', 'DESC')->get();
+        return Tweet::with('images')->orderBy('created_at', 'desc')->get();
     }
 
     public function checkOwnTweet(int $userId, int $tweetId): bool

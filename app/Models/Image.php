@@ -9,6 +9,10 @@ use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Facades\Storage;
 
 #[Appends(['url'])]
+/**
+ * @property int $id
+ * @property string $name
+ */
 class Image extends Model
 {
     /** @use HasFactory<ImageFactory> */
