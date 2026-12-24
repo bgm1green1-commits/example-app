@@ -17,8 +17,8 @@ class Tweet extends Model
     }
 
     /**
-    * @return BelongsToMany<Image, $this, TweetImage>
-    */
+     * @return BelongsToMany<Image, $this, TweetImage>
+     */
     public function images(): BelongsToMany
     {
         return $this->belongsToMany(Image::class, 'tweet_images')
